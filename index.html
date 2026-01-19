@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Progreso Académico</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#4facfe">
+</head>
+<body>
+
+    <header>
+        <h1>📚 Progreso Académico</h1>
+        <p>Mejora tu rendimiento día a día</p>
+    </header>
+
+    <main class="contenedor">
+ <button onclick="activarEnfoque()">🧠 Activar modo enfoque</button>
+<section id="modo-enfoque" style="display:none;">
+    <h2>🔒 Modo enfoque activo</h2>
+    <p>Tiempo restante:</p>
+    <h1 id="temporizador">25:00</h1>
+    <button onclick="desactivarEnfoque()">❌ Salir del modo enfoque</button>
+</section>
+
+        <section class="registro">
+            <h2>Registrar avance</h2>
+             
+            <input type="date" id="fecha">
+            <input type="text" id="materia" placeholder="Materia">
+            <input type="number" id="horas" placeholder="Horas estudiadas">
+            <button onclick="registrarAvance()">Guardar</button>
+        </section>
+
+        <section class="lista">
+            <h2>Avances registrados</h2>
+            <ul id="lista-avances"></ul>
+        </section>
+
+        <section class="resumen">
+            <h2>Resumen semanal</h2>
+            <p>Total de horas: <span id="totalHoras">0</span></p>
+            <p>Promedio diario: <span id="promedio">0</span></p>
+            <p>Rango: <span id="rango">Iniciado</span></p>
+            <button onclick="exportarExcel()">📊 Exportar a Excel</button>
+<button onclick="exportarPDF()">🧾 Exportar a PDF</button>
+
+        </section>
+            <button onclick="reiniciar()">🗑 Reiniciar progreso</button>
+
+            <section class="grafico">
+    <h2>📊 Gráfico de estudio</h2>
+    <div id="contenedor-grafico"></div>
+</section>
+
+<section class="calendario">
+    <h2>🗓 Calendario académico</h2>
+    <div id="calendario"></div>
+</section>
+
+<section class="retos">
+    <h2>🎯 Retos académicos</h2>
+
+    <p>Puntos: <span id="puntos">0</span></p>
+    <p>Nivel: <span id="nivel">Novato</span></p>
+
+    <ul id="lista-retos"></ul>
+</section>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

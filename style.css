@@ -1,0 +1,341 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(120deg, #1e3c72, #2a5298);
+    color: white;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    animation: aparecer 1.2s ease;
+}
+
+.contenedor {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    animation: subir 0.8s ease;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: none;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #00ffcc;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #00cca3;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    padding: 8px;
+    background: rgba(0,0,0,0.2);
+    margin: 5px 0;
+    border-radius: 6px;
+}
+
+@keyframes aparecer {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes subir {
+    from { transform: translateY(30px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+.grafico {
+    text-align: center;
+}
+
+#contenedor-grafico {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    height: 200px;
+    margin-top: 20px;
+}
+
+.barra {
+    width: 50px;
+    background: #00ffcc;
+    border-radius: 8px 8px 0 0;
+    animation: crecer 0.8s ease;
+}
+
+.barra span {
+    display: block;
+    margin-top: -25px;
+    font-size: 12px;
+}
+
+@keyframes crecer {
+    from {
+        height: 0;
+    }
+    to {
+        height: var(--altura);
+    }
+}
+.calendario {
+    text-align: center;
+}
+
+#calendario {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.dia {
+    padding: 10px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.dia.estudiado {
+    background: #00ffcc;
+    color: #000;
+    font-weight: bold;
+}
+.retos {
+    text-align: center;
+}
+
+.retos ul {
+    list-style: none;
+    padding: 0;
+}
+
+.retos li {
+    background: rgba(0,0,0,0.25);
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.reto-completado {
+    background: #00ffcc;
+    color: #000;
+    font-weight: bold;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #f4f6fb;
+    color: #222;
+    min-height: 100vh;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    color: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 0 0 25px 25px;
+}
+
+header h1 {
+    font-size: 1.8rem;
+}
+
+header p {
+    opacity: 0.9;
+    margin-top: 5px;
+}
+
+/* CONTENEDOR */
+.contenedor {
+    max-width: 420px;
+    margin: auto;
+    padding: 15px;
+}
+
+/* SECCIONES */
+section {
+    background: white;
+    border-radius: 18px;
+    padding: 18px;
+    margin-top: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+/* INPUTS */
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 6px 0;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    font-size: 15px;
+}
+
+/* BOTONES */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: #4facfe;
+    border: none;
+    color: white;
+    border-radius: 14px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #339af0;
+}
+
+/* LISTAS */
+ul {
+    list-style: none;
+}
+
+li {
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 12px;
+    background: #f1f3f9;
+    font-size: 14px;
+}
+
+/* RESUMEN */
+.resumen p {
+    margin: 6px 0;
+    font-size: 15px;
+}
+
+/* GRÁFICO */
+#grafico,
+#contenedor-grafico {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    height: 180px;
+    margin-top: 15px;
+}
+
+.barra {
+    width: 30px;
+    background: linear-gradient(180deg, #4facfe, #00f2fe);
+    border-radius: 10px 10px 0 0;
+    transition: height 0.4s ease;
+}
+
+/* CALENDARIO */
+#calendario {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 6px;
+    margin-top: 10px;
+}
+
+.dia {
+    padding: 8px;
+    border-radius: 10px;
+    background: #f1f3f9;
+    font-size: 13px;
+}
+
+.dia.estudiado {
+    background: #4facfe;
+    color: white;
+    font-weight: bold;
+}
+
+/* RETOS */
+.retos li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.reto-completado {
+    background: #d1f7e3;
+    color: #0f5132;
+    font-weight: bold;
+}
+button:active {
+    transform: scale(0.97);
+}
+
+section {
+    animation: aparecer 0.4s ease;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@media print {
+    body {
+        background: white;
+    }
+
+    button {
+        display: none;
+    }
+
+    header {
+        border-radius: 0;
+    }
+
+    section {
+        box-shadow: none;
+    }
+}
+#modo-enfoque {
+    text-align: center;
+    background: linear-gradient(135deg, #111, #333);
+    color: white;
+}
+
+#temporizador {
+    font-size: 3rem;
+    margin: 15px 0;
+}
